@@ -1,0 +1,49 @@
+﻿  AlgorithmsVisualization.cpp
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(166,23): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(212,41): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(277,21): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(278,22): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(314,16): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(389,16): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(438,16): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(468,16): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(474,38): warning C4244: аргумент: преобразование "_Ty" в "_Ty", возможна потеря данных
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(474,38): warning C4244:         with
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(474,38): warning C4244:         [
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(474,38): warning C4244:             _Ty=int
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(474,38): warning C4244:         ]
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(474,38): warning C4244:         and
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(474,38): warning C4244:         [
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(474,38): warning C4244:             _Ty=float
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(474,38): warning C4244:         ]
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(478,52): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(490,37): warning C4244: =: преобразование "_Ty" в "_Ty", возможна потеря данных
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(490,37): warning C4244:         with
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(490,37): warning C4244:         [
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(490,37): warning C4244:             _Ty=float
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(490,37): warning C4244:         ]
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(490,37): warning C4244:         and
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(490,37): warning C4244:         [
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(490,37): warning C4244:             _Ty=int
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(490,37): warning C4244:         ]
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(499,16): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(94,20): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+      D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(94,20):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(119,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::vector<sf::RectangleShape,std::allocator<sf::RectangleShape>> Visualization::visualize<int>(std::vector<int,std::allocator<int>> &)"
+  
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(101,56): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(70,20): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+      D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(70,20):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(180,19):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void Visualization::update<int>(std::vector<int,std::allocator<int>> &,std::vector<sf::RectangleShape,std::allocator<sf::RectangleShape>> &,int)"
+  
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(73,28): warning C4244: инициализация: преобразование "T" в "float", возможна потеря данных
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(73,28): warning C4244:         with
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(73,28): warning C4244:         [
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(73,28): warning C4244:             T=unsigned int
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(73,28): warning C4244:         ]
+D:\Projects\AlgorithmsVisualization\AlgorithmsVisualization.cpp(76,56): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+  AlgorithmsVisualization.vcxproj -> D:\Projects\AlgorithmsVisualization\x64\Debug\AlgorithmsVisualization.exe
